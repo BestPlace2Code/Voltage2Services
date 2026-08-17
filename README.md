@@ -16,21 +16,7 @@ For this course, all found classic and useful computer science problems, concept
 
 ## Course structure
 
-This course consists of 7 main parts:
-
-1. Hardware - How to build all the parts of a modern computer
-
-2. SoftwareBasics - Basic software that is used to work with the hardware
-
-3. DSA - Classic and advanced algorithms and data structures
-
-4. Functional - Functional style, type theory, and formal verification
-
-5. SystemBasics - System programming: concurrency, graphics, networking, messaging, virtualization
-
-6. DistributedInfrastructure - Design of distributed infrastructure, including database management system design
-
-7. Applications - fullstack, gaming, and machine learning
+This course consists of some number main parts:
 
 Each part is divided into chapters. There are 21 chapters in total.
 
