@@ -1,10 +1,10 @@
-# Voltage2Services (or Nand2Tetris 2)
+# Voltage2Services
 
 ## Common words about the repository:
 
 This course covers the most significant but usually poorly covered Computer Science design topics for enterprise software development.
 
-The course structure in this repository closely resembles that of the [Nand2Tetris](https://github.com/IgorAmashukeli/Nand-2-Tetris) course. It explains the basics of computer science, starting from the physical layer and ending with basic abstractions and real-life applications.
+The course structure in this repository closely resembles that of the [Nand2Tetris](https://www.nand2tetris.org/) course. It explains the basics of computer science, starting from the physical layer and ending with basic abstractions and real-life applications.
 
 But it is much deeper and at a higher level than many well-known courses.
 
