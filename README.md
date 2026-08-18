@@ -18,7 +18,7 @@ For this course, all found classic and useful computer science problems, concept
 
 This course consists of some number main parts:
 
-Each part is divided into chapters. There are 21 chapters in total.
+Each part is divided into chapters.
 
 Start with the first chapter of the first part and move on.
 
@@ -33,7 +33,7 @@ The course is structured in such a way that you usually need only knowledge from
 
 In each chapter, you will find what needs to be installed for that chapter.
 
-For all the software needed to be installed, I simply expect you to use Linux (mine is Fedora), but usually, it can also be installed on macOS and Windows. But it is your responsibility to install it. The names and links will be given in each chapter.
+For all the software needed to be installed, I simply expect you to use Linux, but usually, it can also be installed on macOS and Windows. But it is your responsibility to install it. The names and links will be given in each chapter.
 
 ## P.S.
 
